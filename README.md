@@ -1,4 +1,4 @@
-# Hi, I'm lingyicute / lyi 梨 👋
+# Hi, I'm lingyicute / lyi 梨 👋 [![lingyicute on GitRanks: gitranks · Contributor Rank Legend](https://gitranks.com/badge/user/lingyicute/tier.svg?by=contributions&scheme=tier&label=gitranks+%C2%B7+Contributor+Rank)](https://gitranks.com/profile/lingyicute)
 
 ## enfp & les / [92li.uk](https://92li.uk) / 漫漫星河，有一颗是我。
 
